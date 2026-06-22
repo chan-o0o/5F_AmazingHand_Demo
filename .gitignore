@@ -1,0 +1,18 @@
+# 파이썬 가상환경 및 패키지 매니저 백업 제외
+.venv/
+.uv/
+
+# 파이썬 빌드 및 캐시 아티팩트 제외
+**/__pycache__/
+**/*.pyc
+**/*.egg-info/
+build/
+dist/
+
+# MuJoCo 빌드 충돌 원인이 되는 out 폴더 강제 제외
+AHSimulation/out/
+
+# OS 및 에디터 설정 파일
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+{"timestamp":"2026-06-19T04:32:54.203925Z","level":"INFO","fields":{"message":"","name":"MeterProvider.GlobalSet","message":"Global meter provider is set. Meters can now be created using global::meter() or global::meter_with_scope()."},"target":"opentelemetry"}
+Couldn't open plugin directory: No such file or directory
+No plugins found, falling back on no decorations
+/home/woo/amazing_hand_sim/AmazingHand/Demo/.venv/lib/python3.12/site-packages/glfw/__init__.py:917: GLFWError: (65548) b'Wayland: The platform does not provide the window position'
+  warnings.warn(message, GLFWError)
+{"timestamp":"2026-06-19T04:32:54.930325Z","level":"WARN","fields":{"message":"Ignoring output `mj_r_joints_pos` not in node's output list."},"target":"dora_node_api::node"}
+{"timestamp":"2026-06-19T04:33:09.002662Z","level":"WARN","fields":{"message":"Ignoring output `end` not in node's output list."},"target":"dora_node_api::node"}
