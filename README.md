@@ -45,6 +45,16 @@ Ubuntu 환경에서 아래 순서대로 실행하면 셋업이 완료됩니다.
 ### 1. 최초 1회 개발 환경 구축
 리포지토리를 클론한 후, `Demo` 디렉토리로 이동하여 셋업 스크립트를 실행합니다.
 ```bash
-cd AmazingHand/Demo
+cd 5F_AmazingHand_Demo
 chmod +x install_dependencies.sh
 ./install_dependencies.sh
+
+## Start
+dora up
+dora run dataflow_tracking_simu.yml --uv
+
+만약 에러가 뜨면
+dora stop
+uv pip install dora-rs==0.5.0 --force-reinstall
+dora up
+dora run dataflow_tracking_simu.yml --uv
